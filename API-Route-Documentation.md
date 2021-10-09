@@ -1,50 +1,76 @@
-API Routes
-User Session Routes
-GET /api/session Restore the user session
+# API Routes
+## User Session Routes
+* `GET /api/session`
+Restore the user session
 
-POST /api/session User log in
+* `POST /api/session`
+User log in
 
-DELETE /api/session User log out
+* `DELETE /api/session`
+User log out
 
-POST /api/users User sign up
+* `POST /api/users`
+User sign up
 
-PUT /api/users/:userId Update user and return updated user
+* `PUT /api/users/:userId`
+Update user and return updated user
 
-GET /api/users Return list of users
+* `GET /api/users`
+Return list of users
 
-Images
-GET /api/image_feed Return list of images created by session user and their followers
 
-GET /api/users/:userId/images Return list of a users images with their comments and username/photo/id
 
-POST /api/image_feed/create Add new image to database and return new image
+## Images
+* `GET /api/image_feed`
+Return list of images created by session user and their followers
 
-PUT /api/image_feed/:imgId Edit image and return updated image
+* `GET /api/users/:userId/images`
+Return list of a users images with their comments and username/photo/id
 
-DELETE /api/image_feed/:imgId Delete image from the database and return image id
+* `POST /api/image_feed/create`
+Add new image to database and return new image
 
-Followings
-GET /api/users/:userId/followings Return list of users that userId follows
+* `PUT /api/image_feed/:imgId`
+Edit image and return updated image
 
-POST /api/users/:userId/followings/create Add a user for the session user to follow and return user
+* `DELETE /api/image_feed/:imgId`
+Delete image from the database and return image id
 
-DELETE /api/users/:userId/followings/delete Remove a user from the session users follows list and return unfollowed user
 
-GET /api/users/:userId/followers Return list of users that follow userId
+## Followings
+* `GET /api/users/:userId/followings`
+Return list of users that userId follows
 
-Comments
-GET /api/comments Return list of comments on images created by session user and their followers
+* `POST /api/users/:userId/followings/create`
+Add a user for the session user to follow and return user
 
-POST /api/image_feed/:imageId/comments/create Add a comment to an image and return comment
+* `DELETE /api/users/:userId/followings/delete`
+Remove a user from the session users follows list and return unfollowed user
 
-PUT /api/comments/:commentId Edit comment and return updated comment
+* `GET /api/users/:userId/followers`
+Return list of users that follow userId
 
-DELETE /api/comments/:commentId Remove a comment from the database and return comment
 
-Likes
-GET /api/likes Return list of likes for images created by session user and the users they follow
+## Comments
+* `GET /api/comments`
+Return list of comments on images created by session user and their followers
 
-POST /api/image_feed/:imageId/likes/create Add a like to an image and return like
+* `POST /api/image_feed/:imageId/comments/create`
+Add a comment to an image and return comment
 
-DELETE /api/image_feed/:imageId/likes/delete Remove a like from the database and return removed like
+* `PUT /api/comments/:commentId`
+Edit comment and return updated comment
 
+* `DELETE /api/comments/:commentId`
+Remove a comment from the database and return comment
+
+
+## Likes
+* `GET /api/likes`
+Return list of likes for images created by session user and the users they follow
+
+* `POST /api/image_feed/:imageId/likes/create`
+Add a like to an image and return like
+
+* `DELETE /api/image_feed/:imageId/likes/delete`
+Remove a like from the database and return removed like
